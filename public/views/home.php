@@ -4,9 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/public/css/style.css">
+    <link rel="stylesheet" href="/public/css/navbar.css">
     <script src="https://kit.fontawesome.com/86fd901865.js" crossorigin="anonymous"></script>
     <title>Home</title>
 </head>
+<?php include __DIR__ . '/../includes/navbar.php'; ?>
 <body>
     <div class="profileSection">
         <h1>Hallo! Mijn naam is <span class="highlight">Julian</span>.</h1>
